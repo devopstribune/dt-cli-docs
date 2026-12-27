@@ -12,7 +12,7 @@
 
 [🚀 Install](#install) · [⌨️ Commands](#command-reference) · [🔥 Trending](#trending-on-devops-tribune) · [💬 Discussions](https://github.com/devopstribune/dt-cli-docs/discussions) · [⭐ Star](https://github.com/devopstribune/dt-cli-docs)
 
-▶️ **Watch:** [DevOps Tribune introductory video](https://drive.google.com/file/d/1PILNzu9lWtrPOCxSJNA_-fSF8vhjyv1V/view?usp=drivesdk)
+[![Watch: DevOps Tribune Is Live](https://img.youtube.com/vi/TkOe-j00IiY/maxresdefault.jpg)](https://youtu.be/TkOe-j00IiY)<br>▶️ **Watch:** [DevOps Tribune Is Live: 144 Kubernetes, SRE & Platform Engineering Runbooks](https://youtu.be/TkOe-j00IiY)
 
 </div>
 
